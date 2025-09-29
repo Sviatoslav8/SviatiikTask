@@ -1,0 +1,15 @@
+D:\C#\TaskSchool\WidgetsForSchool\bin\Debug\net8.0\WidgetsForSchool.deps.json
+D:\C#\TaskSchool\WidgetsForSchool\bin\Debug\net8.0\WidgetsForSchool.runtimeconfig.json
+D:\C#\TaskSchool\WidgetsForSchool\bin\Debug\net8.0\WidgetsForSchool.dll
+D:\C#\TaskSchool\WidgetsForSchool\bin\Debug\net8.0\WidgetsForSchool.pdb
+D:\C#\TaskSchool\WidgetsForSchool\obj\Debug\net8.0\WidgetsForSchool.csproj.AssemblyReference.cache
+D:\C#\TaskSchool\WidgetsForSchool\obj\Debug\net8.0\WidgetsForSchool.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\TaskSchool\WidgetsForSchool\obj\Debug\net8.0\WidgetsForSchool.AssemblyInfoInputs.cache
+D:\C#\TaskSchool\WidgetsForSchool\obj\Debug\net8.0\WidgetsForSchool.AssemblyInfo.cs
+D:\C#\TaskSchool\WidgetsForSchool\obj\Debug\net8.0\WidgetsForSchool.csproj.CoreCompileInputs.cache
+D:\C#\TaskSchool\WidgetsForSchool\obj\Debug\net8.0\WidgetsForSchool.sourcelink.json
+D:\C#\TaskSchool\WidgetsForSchool\obj\Debug\net8.0\WidgetsForSchool.dll
+D:\C#\TaskSchool\WidgetsForSchool\obj\Debug\net8.0\refint\WidgetsForSchool.dll
+D:\C#\TaskSchool\WidgetsForSchool\obj\Debug\net8.0\WidgetsForSchool.pdb
+D:\C#\TaskSchool\WidgetsForSchool\obj\Debug\net8.0\WidgetsForSchool.genruntimeconfig.cache
+D:\C#\TaskSchool\WidgetsForSchool\obj\Debug\net8.0\ref\WidgetsForSchool.dll
